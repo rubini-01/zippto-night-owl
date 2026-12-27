@@ -1,0 +1,19 @@
+question_id,metric,answer,unit
+Q1,Total delivered orders,,orders
+Q2,City-wise net GMV ranking,,INR
+Q3,Night order share,,percentage
+Q4,Day average order value,,INR
+Q4,Night average order value,,INR
+Q5,Day on-time delivery rate,,percentage
+Q5,Night on-time delivery rate,,percentage
+Q6,Day contribution margin per order,,INR
+Q6,Night contribution margin per order,,INR
+Q7,Worst performing night city,,city
+Q8,Night customer repeat rate,,percentage
+Q9,Day refund rate,,percentage
+Q9,Night refund rate,,percentage
+Q10,Exact duplicate rows removed,,rows
+Q11,Raw UTC records,,rows
+Q12,Control night orders per user,,orders/user
+Q12,Treatment night orders per user,,orders/user
+Q12,Experiment relative lift,,percentage

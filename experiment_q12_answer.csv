@@ -1,0 +1,4 @@
+question_id,metric,answer,unit
+Q12,Control night orders per user,0.6501291742416994,orders/user
+Q12,Free delivery night orders per user,0.74670584889563,orders/user
+Q12,Experiment relative lift,14.85499781894516,percentage

@@ -1,0 +1,9 @@
+Issue,Rows affected,Action taken
+Raw dataset,340249,Loaded original dataset
+Exact duplicates,1133,Removed exact duplicate rows
+City spelling correction,81623,Standardized city names
+UTC timestamp conversion,102044,Converted UTC to IST
+Refund records,10005,Linked refunds to original orders
+Test orders,911,Removed test orders
+Hidden duplicates,2558,Removed repeated order IDs
+Final delivered orders,316981,Retained delivered orders only

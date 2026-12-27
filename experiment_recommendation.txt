@@ -1,0 +1,5 @@
+Orders increased but margin declined. Avoid broad rollout; redesign the offer.
+
+Frequency lift: 14.8550%
+Margin difference per user: -19.1711 INR
+Assumptions: 50:50 intended allocation; zero-order store costs allocated equally per assigned user; post-launch observation through the end of the dataset.
